@@ -1,0 +1,109 @@
+/* The home screen uses the proportions of the project's 1920-by-1080 TV layout. */
+.tv {
+  position:relative;isolation:isolate;color:white;container-type:inline-size;
+  width:100%;height:100%;background:linear-gradient(90deg,#060b1096,transparent 68%),url(./assets/sanctuary.jpg) center/100% 100%;
+  font-family:Arial,sans-serif;line-height:1.2;
+}
+.tv-bar {position:absolute;top:8.16%;left:6.35%;right:6.5%;display:flex;align-items:center;justify-content:space-between;font-size:1.68cqw}
+.tv-bar img {width:21.875cqw}
+.tv-home {position:absolute;top:31.6%;left:6.45%}
+.tv-place {font-size:1.33cqw;text-transform:uppercase;letter-spacing:.13em}
+.tv-title {font:5.5cqw/1.02 Georgia,"Times New Roman",serif;letter-spacing:-.03em;margin:1.28cqw 0 1.6cqw -.15cqw}
+.tv-times {font-size:2cqw;color:#eee}
+.tv-actions {display:flex;gap:2.18cqw;margin:4.18cqw 0 0 .2cqw}
+.tv-button,.option {display:flex;align-items:center;color:white;border-radius:.43cqw;font-size:1.88cqw;background:#0c1015a8}
+.tv-button {height:5.1cqw;border:max(1px,.1cqw) solid #ffffffb5;gap:.98cqw;padding:0 2.05cqw}
+.tv-button svg {width:1.95cqw;height:1.95cqw;stroke-width:2.2}
+.tv .chosen {color:#101317;background:#f6f5f1}
+.tv-button.chosen {outline:max(1px,.22cqw) solid #fff;outline-offset:.32cqw}
+.tv[data-page="list"]::before,.tv[data-page="menu"]::before,.tv[data-page="item"]::before,.tv[data-page="live"]::before {
+  position:absolute;inset:0;content:"";z-index:-1;background:#0a1016cf;
+}
+.tv[data-page="item"]::before,.tv[data-page="live"]::before {background:#0a10165e}
+.panel {position:absolute;top:19%;left:6.35%;right:6.35%}
+.panel h3 {font-size:3.54cqw;font-weight:400;margin:0 0 1.8cqw}
+.options {display:grid;gap:.9cqw}
+.option {width:100%;padding:0 2cqw;min-height:5.3cqw;justify-content:space-between;gap:1cqw;text-align:left;background:#22292eee}
+.speaker {margin-left:auto;font-size:1.6cqw;opacity:.82}
+.tv-card {position:absolute;top:29%;left:6.35%;right:6.35%}
+.tv-card h3 {font:5cqw/1.05 Georgia,serif;margin:0 0 1.2cqw;max-width:12em}
+.tv-card p {font-size:2.2cqw}
+.tv-card .tv-actions {margin-top:3cqw}
+.tv-card .tv-button {font-size:2cqw}
+.tv button:focus-visible,.tv a:focus-visible {outline:2px solid var(--gold);outline-offset:2px}
+dialog {border:1px solid #ffffff30;box-shadow:0 18px 80px #0005;color:var(--paper);background:#12191f;border-radius:16px;padding:24px 30px 28px;max-width:97vw;max-height:96dvh}
+dialog::backdrop {background:#03070bed}
+.dialog-header {justify-content:space-between;gap:24px;margin-bottom:18px}
+.dialog-header h2 {font-size:2.25rem}
+.icon-button {width:44px;height:44px;justify-content:center}
+.dialog-header .icon-button {border:1px solid #ffffff38;border-radius:50%}
+.demo {width:min(1260px,96vw,calc(153vh + 64px))}
+.demo-body {display:flex;align-items:center;gap:clamp(16px,2.6vw,40px)}
+.demo .tv {aspect-ratio:16/9;height:auto;border-radius:6px;box-shadow:0 0 0 2px #ffffff24,0 7px 24px #0006;flex:1;min-width:0}
+#demo-tips,.calendar>p {color:#c0c7cb;font-size:.94rem;margin-top:22px}
+.calendar {width:450px}
+.calendar>p {margin:0 0 20px;max-width:36ch}
+#events {display:grid;gap:10px}
+.event {display:flex;align-items:center;padding:15px 19px;border-radius:7px;justify-content:space-between;background:#ffffff0b;border:1px solid #ffffff40}
+.event:hover {border-color:var(--gold)}
+.event span {display:block;color:#c4c8cc;font-size:.92rem}
+.event svg {color:var(--gold)}
+.remote {
+  --size:187px;
+  width:var(--size);flex:none;display:flex;align-items:center;flex-direction:column;
+  border-radius:43% 43% 40% 40% / 18% 18% 13% 13%;font-size:var(--size);
+  padding:.1em .072em .26em;
+  background:linear-gradient(115deg,#383b3c 0%,#1e2123 34%,#18191b 98%);
+  box-shadow:1px 6px 9px #0008,inset 2px 2px 3px #ffffff35,inset -2px -3px 5px #030404;
+}
+.remote::before {content:"";height:.028em;width:.09em;border-radius:5px;background:#0c0c0d;box-shadow:0 1px 2px #ffffff25;margin-bottom:.14em}
+.remote button {color:#fefefe;display:grid;place-items:center;font-size:inherit;position:relative}
+.remote svg {width:.112em;height:.112em;stroke-width:2}
+.pad {width:100%;aspect-ratio:1;position:relative;border-radius:50%;background:linear-gradient(145deg,#3e4142,#202325);box-shadow:0 3px 6px #000c,inset 1px 1px 2px #ffffff6b,0 0 0 2px #000}
+.pad button {position:absolute;width:33.33%;height:30%;left:33.33%;top:0}
+.pad [data-key="up"] {transform:rotate(-90deg)}
+.pad [data-key="down"] {transform:rotate(90deg);top:70%}
+.pad [data-key="left"] {transform:rotate(180deg);top:35%;left:0;width:30%}
+.pad [data-key="right"] {top:35%;left:70%;width:30%}
+.pad [data-key="select"] {inset:23%;height:54%;width:54%;background:linear-gradient(150deg,#343739,#272a2c);border-radius:50%;box-shadow:0 0 0 .015em #080909,inset 1px 1px 2px #ffffff57,0 4px 8px #000d}
+.remote-keys {display:flex;justify-content:space-between;width:100%;margin-top:.15em;gap:.025em}
+.remote-keys button {flex:1;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#333537,#222426);box-shadow:inset 1px 1px 2px #ffffff35,0 3px 4px #000,0 0 0 1px #000}
+.remote img {margin-top:.23em;width:.245em;opacity:.56}
+.remote[data-highlight="pad"] .pad,.remote[data-highlight="select"] [data-key="select"],.remote[data-highlight="menu"] [data-key="menu"],.remote[data-highlight="back"] [data-key="back"] {background:linear-gradient(150deg,#f5d2a1,#b38552);color:#171518}
+.remote[data-highlight="pad"] .pad button {color:inherit}
+.remote button:hover,.remote button:active,.remote button.pressed {color:var(--gold)}
+.remote [data-key="select"]:hover,.remote [data-key="select"].pressed {background:#695237}
+.remote button:active,.remote button.pressed {scale:.92}
+.demo .remote {--size:165px}
+@media(max-width:1000px) {
+  .demo {padding:18px}
+  .demo .remote {--size:153px}
+  .demo .remote img {display:none}
+  .demo .remote {padding-bottom:.17em}
+}
+@media(max-width:760px) and (orientation:portrait) {
+  .demo {padding:14px 12px 18px;width:97vw}
+  .dialog-header h2 {font-size:1.88rem}
+  .dialog-header {margin:0 0 15px}
+  .demo-body {flex-direction:column;gap:20px}
+  .demo .tv {flex:auto}
+  #demo-tips {font-size:.82rem;text-align:center;margin:18px 5px 0}
+  .demo .remote {--size:175px}
+  .demo .tv-button {font-size:2.8cqw;height:7.5cqw;padding-inline:2.8cqw}
+  .demo .tv-times {font-size:2.5cqw}
+  .demo .panel {top:18%}
+  .demo .option {min-height:7.3cqw;font-size:2.9cqw}
+  .demo .speaker {display:none}
+  .demo .tv-card p {font-size:2.8cqw}
+  .demo .tv-card h3 {max-width:16em}
+}
+@media(max-height:570px) and (orientation:landscape) {
+  .demo {padding:7px 14px;width:99vw;max-width:99vw;max-height:99dvh}
+  .demo .dialog-header {margin-bottom:5px}
+  .demo .dialog-header h2 {font:700 1rem "DM Sans",sans-serif}
+  .demo .icon-button {width:32px;height:32px}
+  .demo-body {max-width:calc(158vh + 68px);margin-inline:auto}
+  .demo .remote {--size:144px;padding:.06em}
+  .demo .remote::before,.demo .remote img {display:none}
+  #demo-tips {font-size:.76rem;margin-top:10px}
+}

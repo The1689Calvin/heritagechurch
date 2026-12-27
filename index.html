@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Heritage Live | Heritage Church Tulsa on Fire TV</title>
+  <meta name="description" content="Try Heritage Live, an independent Fire TV app for Sunday worship and recent sermons from Heritage Church in Tulsa, Oklahoma. Explore the remote and find the next service.">
+  <meta name="theme-color" content="#0b1014">
+  <link rel="icon" href="./assets/seal.png">
+  <link rel="preload" href="./assets/room.webp" as="image">
+  <link rel="preload" href="./assets/sanctuary.jpg" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./television.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="screen" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.6Q6 3 7.5 4L20 11.2q1.3.8 0 1.6L7.5 20Q6 21 6 19.4Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="signal" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4m8.4-8.4a6 6 0 0 1 0 8.4M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="calendar-icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7.5 3v4m9-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></symbol>
+    <symbol id="sun" viewBox="0 0 36 36"><path d="M2 25h32M6 30h24M10 25a8 8 0 1 1 16 0M18 4v7M7.5 7.3l3.4 5.8m17.6-5.8-3.4 5.8M2 16l4 2m28-2-4 2"/></symbol>
+    <symbol id="moon" viewBox="0 0 36 36"><path d="M17 4A14 14 0 1 0 32 22 13.2 13.2 0 0 1 17 4Z"/><path d="M26 5v8m-4-4h8m2 5v4m-2-2h4"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="undo" viewBox="0 0 24 24"><path d="M5 8h10a6 6 0 0 1 0 12H9M9 3 4 8l5 5"/></symbol>
+    <symbol id="home" viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 9v12h5v-7h4v7h5V9"/></symbol>
+    <symbol id="remote" viewBox="0 0 24 24"><rect x="6.5" y="1.5" width="11" height="21" rx="4"/><circle cx="12" cy="8" r="3"/><path d="M10 15h.1m3.9 0h.1m-4.1 3h.1m3.9 0h.1"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#overview">Skip to content</a>
+  <header class="header">
+    <div class="wrap topbar">
+      <a href="#overview" class="brand"><img src="./assets/heritage.png" width="498" height="81" alt="Heritage Church"></a>
+      <button class="icon-button toggle" aria-controls="nav" aria-expanded="false" aria-label="Open navigation" hidden><svg><use href="#list"/></svg></button>
+      <nav id="nav" aria-label="Main">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#guide">Remote guide</a>
+        <a href="#faq">FAQ</a>
+        <a class="outbound" href="https://www.heritagechurchtulsa.com/" target="_blank" rel="noopener">Church website <svg><use href="#external"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="overview">
+    <section class="hero" aria-labelledby="app-title">
+      <div class="stage">
+        <div class="wrap">
+          <div class="intro">
+            <div class="eyebrow"><svg><use href="#screen"/></svg> For Fire TV</div>
+            <h1 id="app-title">Heritage <em>Live</em></h1>
+            <p>Watch Sunday worship and recent sermons from Heritage Church in Tulsa, Oklahoma.</p>
+            <div class="actions">
+              <button class="button primary" data-preview hidden><svg><use href="#play"/></svg>Try TV preview</button>
+              <a class="button secondary" href="https://www.heritagechurchtulsa.com/media/live" target="_blank" rel="noopener"><svg><use href="#signal"/></svg>Watch live</a>
+            </div>
+          </div>
+        </div>
+        <div class="room">
+          <img class="interior" src="./assets/room.webp" alt="" width="1672" height="941" fetchpriority="high">
+          <div class="glass">
+            <div class="tv" id="sample" aria-hidden="true">
+              <div class="tv-bar">
+                <img width="498" height="81" src="./assets/heritage.png" alt="Heritage Church">
+                <span class="clock"></span>
+              </div>
+              <div class="tv-content">
+                <div class="tv-home">
+                  <div class="tv-place">Tulsa, Oklahoma</div>
+                  <p class="tv-title">Lord's Day Worship</p>
+                  <p class="tv-times">Sundays at 10:30 AM and 5:30 PM Central</p>
+                  <div class="tv-actions">
+                    <span class="tv-button chosen"><svg><use href="#play"/></svg>Watch live</span>
+                    <span class="tv-button"><svg><use href="#list"/></svg>Recent sermons</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="launch" data-preview hidden aria-label="Open the interactive TV preview"><svg><use href="#screen"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="worship" aria-labelledby="times-title">
+      <div class="wrap timetable">
+        <div class="when">
+          <h2 id="times-title">Lord's Day Worship</h2>
+          <p>Every Sunday <span aria-hidden="true">&middot;</span> Central time</p>
+        </div>
+        <div class="service">
+          <svg><use href="#sun"/></svg>
+          <div><span>Morning</span><strong>10:30 AM</strong></div>
+        </div>
+        <div class="service">
+          <svg><use href="#moon"/></svg>
+          <div><span>Evening</span><strong>5:30 PM</strong></div>
+        </div>
+        <button class="button calendar-button" id="add" hidden><svg><use href="#calendar-icon"/></svg>Add to calendar</button>
+      </div>
+    </section>
+    <section id="guide" aria-labelledby="guide-title">
+      <div class="wrap guide">
+        <div class="guide-copy">
+          <div class="eyebrow">Remote guide</div>
+          <h2 id="guide-title">Using your remote</h2>
+          <p>Choose a button to see what it does and where to find it.</p>
+          <div class="instructions">
+            <details name="controls" data-part="pad" open>
+              <summary>Navigation ring <svg><use href="#plus"/></svg></summary>
+              <p>Press left or right to switch between Watch live and Recent sermons. In the sermon list, press up or down to choose a message.</p>
+            </details>
+            <details name="controls" data-part="select">
+              <summary>Select <svg><use href="#plus"/></svg></summary>
+              <p>Press the center of the ring to open the highlighted choice. If the player shows a play button, press Select to start the video.</p>
+            </details>
+            <details name="controls" data-part="back">
+              <summary>Back <svg><use href="#plus"/></svg></summary>
+              <p>Go back to the sermon list or the app's home screen. From the home screen, press Back to exit.</p>
+            </details>
+            <details name="controls" data-part="menu">
+              <summary>Menu <svg><use href="#plus"/></svg></summary>
+              <p>Press the three lines for shortcuts to the live page, recent sermons and Home. On Fire TV, you can also open the live page in Amazon Silk if it's installed.</p>
+            </details>
+          </div>
+          <button data-preview class="text-button" hidden>Try the remote <svg><use href="#arrow"/></svg></button>
+        </div>
+        <div class="illustration" aria-hidden="true" inert>
+          <div class="remote" data-highlight="pad">
+            <div class="pad">
+              <button data-key="up" aria-label="Up"><svg><use href="#right"/></svg></button>
+              <button data-key="left" aria-label="Left"><svg><use href="#right"/></svg></button>
+              <button data-key="select" aria-label="Select"></button>
+              <button data-key="right" aria-label="Right"><svg><use href="#right"/></svg></button>
+              <button data-key="down" aria-label="Down"><svg><use href="#right"/></svg></button>
+            </div>
+            <div class="remote-keys">
+              <button data-key="back" aria-label="Back"><svg><use href="#undo"/></svg></button>
+              <button data-key="home" aria-label="Home"><svg><use href="#home"/></svg></button>
+              <button data-key="menu" aria-label="Menu"><svg><use href="#list"/></svg></button>
+            </div>
+            <img src="./assets/seal.png" width="500" height="500" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq">
+        <h2 id="faq-title">Questions</h2>
+        <div>
+          <details>
+            <summary>What is Heritage Live?<svg><use href="#plus"/></svg></summary>
+            <p>Heritage Live is an independent Fire TV project for watching Heritage Church Tulsa's public livestream and recorded sermons with a TV remote.</p>
+          </details>
+          <details>
+            <summary>Can I install the app from this site?<svg><use href="#plus"/></svg></summary>
+            <p>This site offers a browser preview only. You can try the controls without installing anything. The preview uses a selection of sermons and opens videos on the church's website.</p>
+          </details>
+          <details>
+            <summary>Where can I watch past sermons?<svg><use href="#plus"/></svg></summary>
+            <p>Choose Recent sermons in the app, or visit the <a href="https://www.heritagechurchtulsa.com/sermon-archive">full sermon archive</a> to browse by series, topic, speaker or Scripture.</p>
+          </details>
+          <details>
+            <summary>What if a service doesn't start?<svg><use href="#plus"/></svg></summary>
+            <p>Check the <a href="https://www.heritagechurchtulsa.com/media/live">church's live page</a> for the current broadcast. On Fire TV, press Menu to reopen the live page or try Silk. Outside service times, choose Recent sermons.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div><img src="./assets/heritage.png" width="498" height="81" alt="Heritage Church"><p>Heritage Live is an independent Fire TV project.</p></div>
+      <a href="https://www.heritagechurchtulsa.com/media/live">Livestream <svg><use href="#external"/></svg></a>
+      <a href="https://www.heritagechurchtulsa.com/sermon-archive">Sermon archive <svg><use href="#external"/></svg></a>
+      <a href="#overview">Back to top <svg class="up"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog class="demo" id="demo" aria-labelledby="demo-title" aria-describedby="demo-tips">
+    <div class="dialog-header"><h2 id="demo-title">TV preview</h2><button class="icon-button" aria-label="Close preview" data-close><svg><use href="#x"/></svg></button></div>
+    <div class="demo-body"></div>
+    <p id="demo-tips">Use the remote, tap the TV, or press the arrow keys and Enter. Videos open on the church's website.</p>
+    <p class="sr" aria-live="polite" id="announcement"></p>
+  </dialog>
+  <dialog class="calendar" id="calendar" aria-labelledby="calendar-title">
+    <div class="dialog-header"><h2 id="calendar-title">Add to calendar</h2><button class="icon-button" aria-label="Close calendar" data-close><svg><use href="#x"/></svg></button></div>
+    <p>Download a calendar event for the next service. Times shown are Central.</p>
+    <div id="events"></div>
+  </dialog>
+</body>
+</html>
